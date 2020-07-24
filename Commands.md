@@ -1,6 +1,6 @@
 ## Useful Information:
 The plugin has one main command that is used in combination with the sub command to get the wanted result, main command is called
-**`timetokens`** and it has additional aliases **`timetoken`**, **`tt`**, **`token`**, **`tokens`** that you can use instead.  
+**`timetokens`** and it has additional aliases **`timetoken`**, **`tt`**, **`token`**, **`tokens`** that you can use as well.  
 All arguments that that are inside **`<>`** are required while the arguments inside **`[]`** are optional.  
 Main command and sub commands are **not** case sensitive.  
 ***
