@@ -1,4 +1,4 @@
-The API is in very early stages of development and is not guaranteed to work, but if you still with to give it a try heres how.  
+The API is in very early stages of development and is not guaranteed to work, but if you still wish to give it a try heres how.  
 
 ### Adding Time Tokens to your project
 
