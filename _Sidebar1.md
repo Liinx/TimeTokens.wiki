@@ -8,3 +8,5 @@
 * [**Commands**](https://github.com/Liinx/TimeTokens/wiki/Commands)
 * [**Permissions**](https://github.com/Liinx/TimeTokens/wiki/Permissions)
 * [**Placeholders**](https://github.com/Liinx/TimeTokens/wiki/Placeholders)
+  * [Locale](https://github.com/Liinx/TimeTokens/wiki/Placeholders#locale-placeholders)
+  * [Placeholder API](https://github.com/Liinx/TimeTokens/wiki/Placeholders#placeholder-api-supported-placeholders)
