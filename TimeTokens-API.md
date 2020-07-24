@@ -1,10 +1,10 @@
 The API is in very early stages of development and is not guaranteed to work, but if you still wish to give it a try heres how.  
 
-### Adding Time Tokens to your project
+## Adding Time Tokens to your project
 
 Currently the only way to do this is by manually adding the plugin jar to your project.  
 
-### Getting a instance of the API
+## Getting a instance of the API
 
 When the plugin is enabled, instance of Time Tokens will be provided by the Bukkit ServicesManager.  
 Also make sure to add **`TimeTokens`** as `depend` or `softdepend` in the `plugin.yml` file.
@@ -21,7 +21,7 @@ public boolean hasTimeTokens() {
 }
 ```
 
-### Useful information
+## Useful information
 
 **Getting a token player:**  
 ```JAVA
