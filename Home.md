@@ -8,6 +8,7 @@ Latest version can be found [here](https://www.spigotmc.org/resources/.75441/).
 
 ## Contents
 
+* [**Main Page**](https://github.com/Liinx/TimeTokens/wiki)
 * [**Setup**](https://github.com/Liinx/TimeTokens/wiki/Setup)
   * [Install](https://github.com/Liinx/TimeTokens/wiki/Setup#setting-up-the-plugin)
   * [Sign Menu](https://github.com/Liinx/TimeTokens/wiki/Setup#creating-a-sign-menu)
@@ -16,4 +17,11 @@ Latest version can be found [here](https://www.spigotmc.org/resources/.75441/).
 * [**Commands**](https://github.com/Liinx/TimeTokens/wiki/Commands)
 * [**Permissions**](https://github.com/Liinx/TimeTokens/wiki/Permissions)
 * [**Placeholders**](https://github.com/Liinx/TimeTokens/wiki/Placeholders)
+  * [Locale](https://github.com/Liinx/TimeTokens/wiki/Placeholders#locale-placeholders)
+  * [Placeholder API](https://github.com/Liinx/TimeTokens/wiki/Placeholders#placeholder-api-supported-placeholders)
+* [**Configuration files**](https://github.com/Liinx/TimeTokens/wiki/Configuration-files)
+  * [Config](https://github.com/Liinx/TimeTokens/blob/master/resources/config.yml)
+  * [Messages](https://github.com/Liinx/TimeTokens/blob/master/resources/messages.yml)
+  * [Menus](https://github.com/Liinx/TimeTokens/blob/master/resources/menus.yml)
+* [**Migration**](https://github.com/Liinx/TimeTokens/wiki/Migration)
 
