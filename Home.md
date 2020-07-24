@@ -13,5 +13,5 @@ Discord link: [https://discord.gg/dmhJsrJ](https://discord.gg/dmhJsrJ)
 
 ### Bug or problems reporting
 
-If you have found a error or a bug make sure to check it is in fact being caused by Time Tokens before reporting it!  
+If you have found an error or a bug make sure to check it is in fact being caused by Time Tokens before reporting it!  
 Best place to report bugs would be using the [plugin issues tab](https://github.com/Liinx/TimeTokens/issues).
