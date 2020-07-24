@@ -7,3 +7,4 @@
   * [Execute command](https://github.com/Liinx/TimeTokens/wiki/Setup#how-to-use-execute-command)
 * [**Commands**](https://github.com/Liinx/TimeTokens/wiki/Commands)
 * [**Permissions**](https://github.com/Liinx/TimeTokens/wiki/Permissions)
+* [**Placeholders**](https://github.com/Liinx/TimeTokens/wiki/Placeholders)
