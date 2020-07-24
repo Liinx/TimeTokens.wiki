@@ -8,7 +8,7 @@ Latest version of the plugin can be found [here](https://www.spigotmc.org/resour
 
 ### Support with setting up the plugin
 
-If you would like support with setting up the plugin or have a question of how the specific features work, makes sure to read the wiki as the answer you are looking for is likely to be there. If you still couldn't find the answer to your question you can join my discord and ask for help there i will answer as soon as i can.  
+If you would like support with setting up the plugin or have a question of how the specific features work, makes sure to read the wiki as the answer you are looking for is likely to be there. If you still couldn't find the answer to your question you can join my discord and ask for help there, i will answer as soon as i can.  
 Discord link: [https://discord.gg/dmhJsrJ](https://discord.gg/dmhJsrJ)  
 
 ### Bug or problems reporting
