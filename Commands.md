@@ -8,14 +8,14 @@ All arguments that that are inside **<>** are required while the arguments insid
 
 ## List of commands:
 
-**/TT CheckTime <PlayerName> [ServerName]** - Used to check how much time a player has spend on the network or specific server.​\
-**/TT CheckToken <PlayerName> [ServerName]** - Used to check how many tokens a player has or to check how much they earned on a specific server.​\
-**/TT TopTime [Page]** - Show a list of players with the most time spend on the server, if you do not specify the page you will get list of top 10.​\
-**/TT GiveToken <PlayerName> <Amount>** - Used to give a certain a mount of tokens to a player.​\
-**/TT SetToken <PlayerName> <Amount>** - Used to set exact amount tokens to a player.​\
-**/TT TakeTokens <PlayerName> <Amount>** - Used to remove certain amount of tokens from a player, if the player does not have specified amount tokens wont be removed.​\
-**/TT Execute <PlayerName> <Amount> <CommandMapping>** - This command will check if the player has amount of tokens specified, if he does it will executed command from the config file linked to the command mapping on to the targeted player. You can use this command in combination with custom GUI menus that you create in config file to create a nice looking token shops for players to spend there tokens and buy all the cool reward you chose.​\
-**/TT Menu [MenuName]** - This command can be used to open a custom GUIs menu. You can provide the manu name you want to open that is optional if you dont put any names first menu will be opened.​\
-**/TT Help** - Used to display a help page with all the commands. This command is dynamic meaning that it will only show help for the commands that player has permission for.​\
-**/TT Reload** - Used to reload the plugin.\
+* **/TT CheckTime <PlayerName> [ServerName]** - Used to check how much time a player has spend on the network or specific server.​/>
+* **/TT CheckToken <PlayerName> [ServerName]** - Used to check how many tokens a player has or to check how much they earned on a specific server.​/>
+* **/TT TopTime [Page]** - Show a list of players with the most time spend on the server, if you do not specify the page you will get list of top 10.​/>
+* **/TT GiveToken <PlayerName> <Amount>** - Used to give a certain a mount of tokens to a player.​/>
+* **/TT SetToken <PlayerName> <Amount>** - Used to set exact amount tokens to a player.​/>
+* **/TT TakeTokens <PlayerName> <Amount>** - Used to remove certain amount of tokens from a player, if the player does not have specified amount tokens wont be removed.​/>
+* **/TT Execute <PlayerName> <Amount> <CommandMapping>** - This command will check if the player has amount of tokens specified, if he does it will executed command from the config file linked to the command mapping on to the targeted player. You can use this command in combination with custom GUI menus that you create in config file to create a nice looking token shops for players to spend there tokens and buy all the cool reward you chose.​\
+* **/TT Menu [MenuName]** - This command can be used to open a custom GUIs menu. You can provide the manu name you want to open that is optional if you dont put any names first menu will be opened.​\
+* **/TT Help** - Used to display a help page with all the commands. This command is dynamic meaning that it will only show help for the commands that player has permission for.​\
+* **/TT Reload** - Used to reload the plugin.\
 ​
