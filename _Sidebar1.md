@@ -1,5 +1,5 @@
 # Contents
-* [**Home**](https://github.com/Liinx/TimeTokens/wiki)<br>
+* [**Home**](https://github.com/Liinx/TimeTokens/wiki)
 * [**Setup**](https://github.com/Liinx/TimeTokens/wiki/Setup)
   * [Install](https://github.com/Liinx/TimeTokens/wiki/Setup#setting-up-the-plugin)
   * [Sign Menu](https://github.com/Liinx/TimeTokens/wiki/Setup#creating-a-sign-menu)
