@@ -16,7 +16,8 @@
 5. Start the server.
 6. Thats it your backend servers are now linked to a single database.
 
-_You have to use `MySQL` database type if you wish to link all the backend servers on your network._
+_You have to use `MySQL` database type if you wish to link all the backend servers on your network._  
+_You need to have Java 8 or higher in order for plugin to work properly regardless of the setup you are using._  
 
 ## Creating a sign menu
 
