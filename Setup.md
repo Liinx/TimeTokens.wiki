@@ -1,4 +1,4 @@
-## Setting up the plugin
+## Install setup for the plugin
 
 ### Install setup for a single Spigot server
 
