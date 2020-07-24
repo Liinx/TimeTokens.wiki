@@ -6,7 +6,7 @@ Before applying anything you read here make sure you have the latest version of 
 Latest version can be found [here](https://www.spigotmc.org/resources/.75441/).
 
 
-# Contents
+## Contents
 
 * [**Setup**](https://github.com/Liinx/TimeTokens/wiki/Setup)
   * [Install](https://github.com/Liinx/TimeTokens/wiki/Setup#setting-up-the-plugin)
