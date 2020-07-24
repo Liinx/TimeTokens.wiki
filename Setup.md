@@ -18,7 +18,7 @@
 
 _You have to use `MySQL` database type if you wish to link all the backend servers on your network._
 
-### Creating a sign menu
+## Creating a sign menu
 
 To create a sign menu all you need to do is write `[TokenMenu]` on the `line 2` and put name of the menu on the `line 3` and thats it.  
 You can configure the display layout of the sign in the config file by changing the following config values(the menu creating process above still remains unchanged).  
@@ -27,7 +27,7 @@ You can configure the display layout of the sign in the config file by changing 
 > `sign-menu-3: '%menuName%'`  
 > `sign-menu-4: '---------------'`  
 
-### Tokens awarding per group
+## Tokens awarding per group
 
 If you wish for the players with specific groups to receive different amount of tokens instead of the default value you can configure that for each group in the config file. In order to do that you need to follow the following steps.  
 
@@ -40,7 +40,7 @@ If you wish for the players with specific groups to receive different amount of 
 _Note: Default group does not need `time-token.group.<GroupName>` permission because if the plugin cant find the said permission it will award players of that group the default amount of tokens._
 
 
-### How to use execute command
+## How to use execute command
 
 If you have mapped child value for command in the config file under the `commands` value like this for example:  
 `give5000: eco give %playerName% 5000`  
