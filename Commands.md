@@ -17,3 +17,7 @@ Main command and sub commands are **not** case sensitive.
 * **`/TT Menu [MenuName]`** - This command is used to open a custom GUIs menu. You can provide the menu name you want to open, if you dont put any names first available menu in the menus file will be opened.​  
 * **`/TT Help`** - Used to display a help page with all the commands. This command is dynamic meaning that it will only show help for the commands that player has permission for.​  
 * **`/TT Reload`** - Used to reload the plugin.  
+
+<br>
+
+_Note: Tokens are still server wide you just have the ability to check how many have players earned on each server._
