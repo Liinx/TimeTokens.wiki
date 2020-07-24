@@ -23,11 +23,12 @@ _You need to have Java 8 or higher in order for plugin to work properly regardle
 
 To create a sign menu all you need to do is write `[TokenMenu]` on the `line 2` and put name of the menu on the `line 3` and thats it.  
 You can configure the display layout of the sign in the config file by changing the following config values(the menu creating process above still remains unchanged).  
-> `sign-menu-1: '---------------'`  
-> `sign-menu-2: '> Click to open <'`  
-> `sign-menu-3: '%menuName%'`  
-> `sign-menu-4: '---------------'`  
-
+```
+ sign-menu-1: '---------------'  
+ sign-menu-2: '> Click to open <'  
+ sign-menu-3: '%menuName%'  
+ sign-menu-4: '---------------'  
+```
 ## Tokens awarding per group
 
 If you wish for the players with specific groups to receive different amount of tokens instead of the default value you can configure that for each group in the config file. In order to do that you need to follow the following steps.  
