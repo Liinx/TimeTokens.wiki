@@ -14,3 +14,4 @@
   * [Config](https://github.com/Liinx/TimeTokens/blob/master/resources/config.yml)
   * [Messages](https://github.com/Liinx/TimeTokens/blob/master/resources/messages.yml)
   * [Menus](https://github.com/Liinx/TimeTokens/blob/master/resources/menus.yml)
+* [**Migration**](https://github.com/Liinx/TimeTokens/wiki/Migration)
