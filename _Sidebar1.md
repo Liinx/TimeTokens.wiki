@@ -7,6 +7,6 @@ tsss
 > ssss
 Test
 ***
-[Test Page](https://github.com/Liinx/TimeTokens/wiki)
+[Test Page](https://github.com/Liinx/TimeTokens/wiki/Page-2)
 ts
 s
