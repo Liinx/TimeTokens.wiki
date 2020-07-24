@@ -20,4 +20,4 @@ Main command and sub commands are **not** case sensitive.
 
 <br>
 
-_Note: Tokens are still server wide you just have the ability to check how many have players earned on each server._
+_Note: Tokens are still server wide you just have the ability to check how many have player earned on each server._
