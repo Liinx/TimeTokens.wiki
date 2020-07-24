@@ -15,23 +15,3 @@ Discord link: [https://discord.gg/dmhJsrJ](https://discord.gg/dmhJsrJ)
 
 If you have found a error or a bug make sure to check it is in fact being caused by Time Tokens before reporting it!  
 Best place to report bugs would be using the [plugin issues tab](https://github.com/Liinx/TimeTokens/issues).
-
-## Contents
-
-* [**Main Page**](https://github.com/Liinx/TimeTokens/wiki)
-* [**Setup**](https://github.com/Liinx/TimeTokens/wiki/Setup)
-  * [Install](https://github.com/Liinx/TimeTokens/wiki/Setup#setting-up-the-plugin)
-  * [Sign Menu](https://github.com/Liinx/TimeTokens/wiki/Setup#creating-a-sign-menu)
-  * [Token per group](https://github.com/Liinx/TimeTokens/wiki/Setup#tokens-awarding-per-group)
-  * [Execute command](https://github.com/Liinx/TimeTokens/wiki/Setup#how-to-use-execute-command)
-* [**Commands**](https://github.com/Liinx/TimeTokens/wiki/Commands)
-* [**Permissions**](https://github.com/Liinx/TimeTokens/wiki/Permissions)
-* [**Placeholders**](https://github.com/Liinx/TimeTokens/wiki/Placeholders)
-  * [Locale](https://github.com/Liinx/TimeTokens/wiki/Placeholders#locale-placeholders)
-  * [Placeholder API](https://github.com/Liinx/TimeTokens/wiki/Placeholders#placeholder-api-supported-placeholders)
-* [**Configuration files**](https://github.com/Liinx/TimeTokens/wiki/Configuration-files)
-  * [Config](https://github.com/Liinx/TimeTokens/blob/master/resources/config.yml)
-  * [Messages](https://github.com/Liinx/TimeTokens/blob/master/resources/messages.yml)
-  * [Menus](https://github.com/Liinx/TimeTokens/blob/master/resources/menus.yml)
-* [**Migration**](https://github.com/Liinx/TimeTokens/wiki/Migration)
-
