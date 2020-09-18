@@ -23,3 +23,16 @@ This placeholder will work with other plugins as well as within the config files
 * **`%timetokens_daily_bonus_remaining%`** - Time until the next time player can receive there daily bonus.
 * **`%timetokens_server_name%`** - Sub-server name that the player is currently on.
 * **`%timetokens_currently_open_menu%`** - Menu that is currently open to player if there is one.
+
+## MVdWPlaceholderAPI supported placeholders
+
+This placeholder will work trought PAPI allowing you same functionality with MVdWPlaceholderAPI as well.  
+
+* **`{placeholderapi_timetokens_time_played}`** - Time player spent on the network.
+* **`{placeholderapi_timetokens_token_name_plural}`** - Name of the tokens in plural.
+* **`{placeholderapi_timetokens_token_name_singular}`** - Name of the tokens in singular.
+* **`{placeholderapi_timetokens_player_name}`** - Players name.
+* **`{placeholderapi_timetokens_player_tokens}`** - Amount of tokens that player has on the network.
+* **`{placeholderapi_timetokens_daily_bonus_remaining}`** - Time until the next time player can receive there daily bonus.
+* **`{placeholderapi_timetokens_server_name}`** - Sub-server name that the player is currently on.
+* **`{placeholderapi_timetokens_currently_open_menu}`** - Menu that is currently open to player if there is one.
