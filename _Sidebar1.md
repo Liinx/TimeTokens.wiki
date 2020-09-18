@@ -10,6 +10,7 @@
 * [**Placeholders**](https://github.com/Liinx/TimeTokens/wiki/Placeholders)
   * [Locale](https://github.com/Liinx/TimeTokens/wiki/Placeholders#locale-placeholders)
   * [Placeholder API](https://github.com/Liinx/TimeTokens/wiki/Placeholders#placeholder-api-supported-placeholders)
+  * [MVdWPlaceholderAPI](https://github.com/Liinx/TimeTokens/wiki/Placeholders#mvdwplaceholderapi-supported-placeholders)
 * [**Configuration files**](https://github.com/Liinx/TimeTokens/wiki/Configuration-files)
   * [Config](https://github.com/Liinx/TimeTokens/blob/master/resources/config.yml)
   * [Messages](https://github.com/Liinx/TimeTokens/blob/master/resources/messages.yml)
