@@ -10,6 +10,7 @@
 **`time-token.command.check-time`** - Access to check token command.  
 **`time-token.command.check-token`** - Access to check time command.  
 **`time-token.command.check-top-time`** - Access to top time command.  
+**`time-token.command.check-top-token`** - Access to top token command.  
 **`time-token.command.give-token`** - Access to give token command.  
 **`time-token.command.set-token`** - Access to set token command.  
 **`time-token.command.take-token`** - Access to take token command.  
