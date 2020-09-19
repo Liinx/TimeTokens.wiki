@@ -10,6 +10,7 @@ Main command and sub commands are **not** case sensitive.
 * **`/TT CheckTime <PlayerName> [ServerName]`** - Used to check how much time a player has spend on the network or specific server.​  
 * **`/TT CheckToken <PlayerName> [ServerName]`** - Used to check how many tokens a player has or to check how much they earned on a specific server.​  
 * **`/TT TopTime [Page]`** - Show a list of players with the most time spend on the server, if you do not specify the page you will get list of top 10.​  
+* **`/TT TopToken [Page]`** - Show a list of players with the most tokens on the server, if you do not specify the page you will get list of top 10.​  
 * **`/TT GiveToken <PlayerName> <Amount>`** - Used to add a certain amount of tokens to players already existing amount.​  
 * **`/TT SetToken <PlayerName> <Amount>`** - Used to set exact amount tokens to a player.​  
 * **`/TT TakeTokens <PlayerName> <Amount>`** - Used to remove certain amount of tokens from a player, if the player has less then specified amount tokens wont be removed.​  
