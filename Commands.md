@@ -12,6 +12,7 @@ Main command and sub commands are **not** case sensitive.
 * **`/TT TopTime [Page]`** - Show a list of players with the most time spend on the server, if you do not specify the page you will get list of top 10.​  
 * **`/TT TopToken [Page]`** - Show a list of players with the most tokens on the server, if you do not specify the page you will get list of top 10.​  
 * **`/TT GiveToken <PlayerName> <Amount>`** - Used to add a certain amount of tokens to players already existing amount.​  
+* **`/TT GiftToken <PlayerName> <Amount>`** - Used to give some of your tokens to another player.​  
 * **`/TT SetToken <PlayerName> <Amount>`** - Used to set exact amount tokens to a player.​  
 * **`/TT TakeTokens <PlayerName> <Amount>`** - Used to remove certain amount of tokens from a player, if the player has less then specified amount tokens wont be removed.​  
 * **`/TT Execute <PlayerName> <Amount> <CommandMapping>`** - This command will check if the player has amount of tokens specified, if he does it will executed command from the config file linked to the command mapping on to the targeted player.  
