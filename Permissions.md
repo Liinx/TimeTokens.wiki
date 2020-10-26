@@ -11,6 +11,7 @@
 **`time-token.command.check-token`** - Access to check time command.  
 **`time-token.command.check-top-time`** - Access to top time command.  
 **`time-token.command.check-top-token`** - Access to top token command.  
+**`time-token.command.grant-boost`** - Access to grant boost command.  
 **`time-token.command.give-token`** - Access to give token command.  
 **`time-token.command.gift-token`** - Access to gift token command.  
 **`time-token.command.set-token`** - Access to set token command.  
