@@ -9,6 +9,10 @@ This placeholders are only meant to be used inside the Time Tokens config files,
 * **`%menuName%`** - Name of the menu.
 * **`%commandMapping%`** - Mapping for the custom commands.
 * **`%command%`** - Custom command that is being executed on the player.
+* **`%serverName%`** - Current server name. 
+* **`%boostName%`** - Boost name relevant to the message. 
+* **`%boostOwner%`** - Player being affected by player specific boost. 
+* **`%boostActivator%`** - The one who bought/activated the boost. 
 * **`%nl%`** - Line separator.
 ​
 ## Placeholder API supported placeholders
