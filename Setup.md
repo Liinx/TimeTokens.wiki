@@ -70,9 +70,9 @@ In the config file of the plugin you will find boosting setup category named `to
 `name` Is the boost name and the way you care going to be calling them make sure its one word you cant have spaces.  
 `boost-type` Is the type of boost there are 3 possible types that you can use:  
 ``` 
-* **PLAYER_SPECIFIC **affects only one player on all servers.  
-* **SERVER_WIDE **affects all players on one server.  
-* **NETWORK_WIDE **affects all players on all servers.  
+PLAYER_SPECIFIC - affects only one player on all servers.  
+SERVER_WIDE - affects all players on one server.  
+NETWORK_WIDE - affects all players on all servers.  
 ```  
 `multiplier` Is the amount the users default token amount or rank amount(if he has one) is multiplied by.  
 `duration` Is the duration of the booster in seconds.  
