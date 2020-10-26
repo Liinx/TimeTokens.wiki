@@ -83,6 +83,7 @@ You need to have all of this fields in order for your booster to count and be us
 
 To use a booster you simple need to run `GrantBoost` command, for the example we created above we would do the following.  
 **`/TT GrantBoost ServerName DoubleTime Lynx`**  
+
 This will give `DoubleTime` boost that lasts `86,400` seconds or 24 hours to the player `Lynx` on all the servers and the message will say that `ServerName` granted the boost to `Lynx`.  
 Now the syntax for the command is a bit different depending on the boost type so here are examples for each boost type:  
 `PLAYER_SPECIFIC` - **`/TT GrantBoost <BoostActivator> <BoostName> <PlayerName>`**  
