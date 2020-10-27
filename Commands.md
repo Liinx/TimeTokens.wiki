@@ -9,6 +9,7 @@ Main command and sub commands are **not** case sensitive.
 
 * **`/TT CheckTime <PlayerName> [ServerName]`** - Used to check how much time a player has spend on the network or specific server.​  
 * **`/TT CheckToken <PlayerName> [ServerName]`** - Used to check how many tokens a player has or to check how much they earned on a specific server.​  
+* **`/TT CheckBoosts [PlayerName]`** - Used to check active boosts on the server or the ones affecting the specific player.  
 * **`/TT TopTime [Page]`** - Show a list of players with the most time spend on the server, if you do not specify the page you will get list of top 10.​  
 * **`/TT TopToken [Page]`** - Show a list of players with the most tokens on the server, if you do not specify the page you will get list of top 10.​ 
 * **`/TT GrantBoost <BoostActivator> <BoostName> [PlayerName/ServerName]`** - Used to grant a specific boost to a player, server or the entire network. 
