@@ -13,6 +13,7 @@ This placeholders are only meant to be used inside the Time Tokens config files,
 * **`%boostName%`** - Boost name relevant to the message. 
 * **`%boostOwner%`** - Player being affected by player specific boost. 
 * **`%boostActivator%`** - The one who bought/activated the boost. 
+* **`%boostMultiplierSum%`** - Combined effect of all boosts affecting the player.
 * **`%nl%`** - Line separator.
 ​
 ## Placeholder API supported placeholders
