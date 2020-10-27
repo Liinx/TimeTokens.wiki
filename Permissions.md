@@ -9,6 +9,7 @@
 **`time-token.command.*`** - Access to all the commands.  
 **`time-token.command.check-time`** - Access to check token command.  
 **`time-token.command.check-token`** - Access to check time command.  
+**`time-token.command.check-boosts`** - Access to check boosts command.  
 **`time-token.command.check-top-time`** - Access to top time command.  
 **`time-token.command.check-top-token`** - Access to top token command.  
 **`time-token.command.grant-boost`** - Access to grant boost command.  
