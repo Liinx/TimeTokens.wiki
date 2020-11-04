@@ -64,7 +64,7 @@ In the config file of the plugin you will find boosting setup category named `to
     name: 'DoubleTime'
     boost-type: PLAYER_SPECIFIC
     multiplier: 2
-    duration: 86,400
+    duration: 86400
 ```
 `0` Is the first empty number just make sure its not already taken by another boost.  
 `name` Is the boost name and the way you care going to be calling them make sure its one word you cant have spaces.  
