@@ -1,11 +1,11 @@
-## Useful Information:
+## Useful Information
 The plugin has one main command that is used in combination with the sub command to get the wanted result, main command is called
 **`timetokens`** and it has additional aliases **`timetoken`**, **`tt`**, **`token`**, **`tokens`** that you can use as well.  
 All arguments that that are inside **`<>`** are required while the arguments inside **`[]`** are optional.  
 Main command and sub commands are **not** case sensitive.  
 ***
 
-## List of commands:
+## List of commands
 
 * **`/TT CheckTime <PlayerName> [ServerName]`** - Used to check how much time a player has spend on the network or specific server.​  
 * **`/TT CheckToken <PlayerName> [ServerName]`** - Used to check how many tokens a player has or to check how much they earned on a specific server.​  
