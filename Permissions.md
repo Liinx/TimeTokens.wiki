@@ -1,4 +1,4 @@
-## List of permissions:
+## List of permissions
 
 **`time-token.*`** - Full Access to the plugin.  
 **`time-token.admin`** - Admin privilege.  
