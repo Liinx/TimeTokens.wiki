@@ -19,5 +19,5 @@
 * [**Migration**](https://github.com/Liinx/TimeTokens/wiki/Migration)
 * [**Developer API**](https://github.com/Liinx/TimeTokens/wiki/TimeTokens-API)
 
-[**Check out Smart Announcers**](https://www.spigotmc.org/resources/smart-announcers-1-8-1-16.85575/)
+[**Check out Smart Announcers**](https://www.spigotmc.org/resources/smart-announcers-1-8-1-16.85575/)  
 [**Check out Time Tokens**](https://www.spigotmc.org/resources/time-tokens-earn-tokens-make-shops-give-booster-1-8-1-16.75441/)
