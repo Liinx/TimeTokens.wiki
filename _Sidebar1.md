@@ -18,3 +18,5 @@
   * [Menus](https://github.com/Liinx/TimeTokens/blob/master/resources/menus.yml)
 * [**Migration**](https://github.com/Liinx/TimeTokens/wiki/Migration)
 * [**Developer API**](https://github.com/Liinx/TimeTokens/wiki/TimeTokens-API)
+
+[**Check out Smart Announcers**](https://www.spigotmc.org/resources/smart-announcers-1-8-1-16.85575/)
