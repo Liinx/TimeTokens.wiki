@@ -19,7 +19,7 @@
 _You have to use `MySQL` database type if you wish to link all the backend servers on your network._  
 
 _You need to have Java 8 or higher in order for plugin to work properly regardless of the setup you are using._  
-_If you are using `MySQL` setup make sure that after you have setup plugin on all of the servers and turned all of them on, you log in to each of them before opening it to the public.
+_If you are using `MySQL` setup make sure that after you have setup plugin on all of the servers and turned all of them on, you log in to each of them(at least once) before opening it to the public.  
 
 ## Creating a sign menu
 
