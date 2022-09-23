@@ -1,6 +1,6 @@
 ## Config file
 
-This file contains all the setting that you can change to further personalize the plugin to your lickings.  
+This file contains all the setting that you can change to further personalize the plugin to your likings.  
 You can view the config file [here](https://github.com/Liinx/TimeTokens/blob/master/resources/config.yml).
 
 ## Messages file
